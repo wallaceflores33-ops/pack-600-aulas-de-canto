@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Pack de Canto – 600 Aulas Estruturadas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#14171C;color:#F5F1E8;line-height:1.75;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Playfair Display',serif}
+
+/* WAVES DIVIDER */
+.wave-divider{width:100%;overflow:hidden;line-height:0;opacity:.08;pointer-events:none}
+.wave-divider svg{display:block;width:100%}
+
+/* NOTE DECO */
+.note-deco{position:absolute;font-size:80px;opacity:.04;font-family:serif;pointer-events:none;user-select:none;color:#E8B04B}
+
+/* BADGE */
+.badge{display:inline-block;border:1px solid rgba(232,176,75,.35);color:#E8B04B;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 18px;border-radius:3px;margin-bottom:32px}
+
+/* SECTIONS */
+section,.section{padding:96px 24px;max-width:760px;margin:0 auto}
+.full-section{padding:96px 0}
+
+/* HERO */
+.hero-wrap{background:#14171C;position:relative;overflow:hidden;padding:0 24px 80px}
+.hero-inner{max-width:760px;margin:0 auto;padding-top:88px}
+.hero-pre{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.mic-icon{flex-shrink:0}
+.hero-h1{font-family:'Playfair Display',serif;font-size:clamp(34px,5.5vw,58px);font-weight:900;line-height:1.12;color:#F5F1E8;margin-bottom:28px}
+.hero-h1 .gold{color:#E8B04B}
+.hero-sub{font-size:18px;color:rgba(245,241,232,.65);max-width:600px;line-height:1.75;margin-bottom:48px}
+.hero-cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.btn-gold{display:inline-block;background:#E8B04B;color:#14171C;font-size:15px;font-weight:700;padding:18px 40px;border-radius:4px;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;border:none;transition:background .15s,transform .15s}
+.btn-gold:hover{background:#f0c060;transform:translateY(-1px)}
+.hero-cta-note{font-size:12px;color:rgba(245,241,232,.35);letter-spacing:.5px}
+.hero-mockup{margin-top:64px;display:flex;justify-content:center}
+.pdf-mockup{width:280px;background:#1E2229;border:1px solid rgba(232,176,75,.25);border-radius:8px;padding:28px 24px;box-shadow:0 32px 80px rgba(0,0,0,.55),0 0 0 1px rgba(232,176,75,.08);position:relative}
+.pdf-corner{position:absolute;top:0;right:0;width:0;height:0;border-style:solid;border-width:0 32px 32px 0;border-color:transparent #E8B04B transparent transparent;border-top-right-radius:8px}
+.pdf-header{display:flex;align-items:center;gap:10px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid rgba(232,176,75,.15)}
+.pdf-icon{width:36px;height:36px;background:rgba(232,176,75,.12);border-radius:4px;display:flex;align-items:center;justify-content:center}
+.pdf-title{font-size:13px;font-weight:600;color:#F5F1E8;line-height:1.3}
+.pdf-sub{font-size:11px;color:rgba(245,241,232,.4);margin-top:2px}
+.pdf-lines{display:flex;flex-direction:column;gap:7px}
+.pdf-line{height:7px;background:rgba(245,241,232,.08);border-radius:2px}
+.pdf-line.short{width:65%}
+.pdf-line.gold{background:rgba(232,176,75,.2);width:45%}
+.pdf-badge{position:absolute;bottom:-14px;right:24px;background:#E8B04B;color:#14171C;font-size:11px;font-weight:700;padding:5px 14px;border-radius:20px;letter-spacing:.5px}
+
+/* SUBHEADLINE BAND */
+.band{background:#1A1D22;border-top:1px solid rgba(232,176,75,.12);border-bottom:1px solid rgba(232,176,75,.12);padding:48px 24px;text-align:center}
+.band p{font-size:20px;color:rgba(245,241,232,.75);max-width:640px;margin:0 auto;line-height:1.8}
+.band strong{color:#F5F1E8;font-weight:600}
+
+/* LEAD */
+.lead-section{background:#14171C}
+.lead-section p{font-size:17px;color:rgba(245,241,232,.72);margin-bottom:22px;max-width:700px}
+.lead-section p.highlight{font-size:19px;color:#F5F1E8;font-family:'Playfair Display',serif;font-style:italic;border-left:2px solid #E8B04B;padding-left:20px;margin:36px 0}
+
+/* COMPARATIVO */
+.compare-wrap{background:#1A1D22;padding:96px 24px}
+.compare-inner{max-width:760px;margin:0 auto}
+.compare-title{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:#F5F1E8;margin-bottom:48px}
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:540px){.compare-grid{grid-template-columns:1fr}}
+.compare-card{border-radius:6px;padding:32px 28px}
+.compare-card.bad{background:#181B20;border:1px solid rgba(245,241,232,.06)}
+.compare-card.good{background:#1C2118;border:1px solid rgba(100,180,80,.18)}
+.compare-card h3{font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px}
+.compare-card.bad h3{color:rgba(245,241,232,.3)}
+.compare-card.good h3{color:#8BC47A}
+.compare-item{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}
+.compare-icon{width:20px;height:20px;min-width:20px;margin-top:2px;display:flex;align-items:center;justify-content:center}
+.compare-item p{font-size:14px;line-height:1.6;color:rgba(245,241,232,.65)}
+.vs-badge{display:flex;align-items:center;justify-content:center;margin-top:0}
+@media(min-width:540px){.vs-badge{display:none}}
+
+/* DOR CARD */
+.dor-wrap{background:#14171C;padding:96px 24px}
+.dor-inner{max-width:760px;margin:0 auto}
+.dor-card{background:#1A1D22;border:1px solid rgba(232,176,75,.2);border-radius:8px;padding:48px 40px;text-align:center;position:relative;overflow:hidden}
+.dor-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#E8B04B,transparent)}
+.dor-eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#E8B04B;margin-bottom:16px}
+.dor-num{font-family:'Playfair Display',serif;font-size:clamp(52px,10vw,88px);font-weight:900;color:#E8B04B;line-height:1;margin-bottom:12px}
+.dor-label{font-size:15px;color:rgba(245,241,232,.5);max-width:420px;margin:0 auto;line-height:1.7}
+.dor-note{font-size:13px;color:rgba(232,176,75,.5);margin-top:24px}
+
+/* SOLUÇÃO */
+.solucao-section{background:#1A1D22}
+.solucao-section h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,40px);font-weight:800;color:#F5F1E8;line-height:1.2;margin-bottom:32px}
+.solucao-section h2 span{color:#E8B04B}
+.solucao-section p{font-size:17px;color:rgba(245,241,232,.7);margin-bottom:20px}
+.solucao-section p strong{color:#F5F1E8;font-weight:600}
+
+/* BENEFÍCIOS */
+.benefits-wrap{background:#F5F1E8;padding:96px 24px}
+.benefits-inner{max-width:760px;margin:0 auto}
+.benefits-inner h2{font-family:'Playfair Display',serif;font-size:32px;font-weight:800;color:#14171C;margin-bottom:48px}
+.benefit-item{display:flex;gap:20px;align-items:flex-start;margin-bottom:28px;padding-bottom:28px;border-bottom:1px solid rgba(20,23,28,.07)}
+.benefit-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.b-icon{width:40px;height:40px;min-width:40px;border:1.5px solid rgba(232,176,75,.6);border-radius:4px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.benefit-text h4{font-size:15px;font-weight:600;color:#14171C;margin-bottom:4px}
+.benefit-text p{font-size:14px;color:rgba(20,23,28,.6);margin:0;line-height:1.65}
+
+/* BÔNUS */
+.bonus-wrap{background:#14171C;padding:96px 24px}
+.bonus-inner{max-width:760px;margin:0 auto}
+.bonus-inner h2{font-family:'Playfair Display',serif;font-size:32px;font-weight:800;color:#F5F1E8;margin-bottom:12px}
+.bonus-sub{font-size:15px;color:rgba(245,241,232,.45);margin-bottom:48px}
+.bonus-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.bonus-card{background:#1A1D22;border:1px solid rgba(232,176,75,.1);border-radius:6px;overflow:hidden;transition:border-color .2s}
+.bonus-card:hover{border-color:rgba(232,176,75,.3)}
+.bonus-card-top{height:160px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid rgba(232,176,75,.08);padding:12px}
+.bonus-card-top img{max-height:136px;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 20px rgba(0,0,0,.5))}
+.bonus-card-body{padding:14px 16px}
+.bonus-card-body p{font-size:13px;color:rgba(245,241,232,.7);line-height:1.5;margin:0}
+.bonus-tag{display:inline-block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#E8B04B;margin-bottom:6px}
+
+/* PROVA SOCIAL */
+.prova-wrap{background:#1A1D22;padding:96px 24px;border-top:1px solid rgba(232,176,75,.08)}
+.prova-inner{max-width:760px;margin:0 auto}
+.prova-inner h2{font-family:'Playfair Display',serif;font-size:32px;font-weight:800;color:#F5F1E8;margin-bottom:48px;text-align:center}
+.t-card{background:#14171C;border-left:2px solid #E8B04B;border-radius:0 6px 6px 0;padding:28px 32px;margin-bottom:20px}
+.t-card p{font-size:16px;color:rgba(245,241,232,.75);font-style:italic;line-height:1.8;margin-bottom:14px}
+.t-card .autor{font-size:12px;color:#E8B04B;font-weight:600;letter-spacing:1px;font-style:normal;text-transform:uppercase}
+.t-placeholder{background:#14171C;border:1px dashed rgba(232,176,75,.15);border-radius:6px;padding:32px;text-align:center}
+.t-placeholder p{color:rgba(245,241,232,.25);font-size:13px;line-height:1.8;margin:0}
+
+/* OFERTA */
+.oferta-wrap{background:#14171C;padding:96px 24px;position:relative;overflow:hidden}
+.oferta-wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#E8B04B,transparent)}
+.oferta-inner{max-width:760px;margin:0 auto}
+.oferta-inner h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,40px);font-weight:800;color:#F5F1E8;margin-bottom:48px}
+.price-card{background:#1A1D22;border:1px solid rgba(232,176,75,.25);border-radius:8px;padding:48px 40px;text-align:center;max-width:520px;margin:0 auto}
+.price-de{font-size:16px;color:rgba(245,241,232,.3);text-decoration:line-through;margin-bottom:8px;letter-spacing:.5px}
+.price-por{font-family:'Playfair Display',serif;font-size:72px;font-weight:900;color:#E8B04B;line-height:1}
+.price-por sub{font-size:28px;vertical-align:middle;font-family:'Inter',sans-serif;font-weight:600}
+.price-por sup{font-size:32px;font-family:'Inter',sans-serif;font-weight:600}
+.price-tags{display:flex;justify-content:center;gap:12px;margin:20px 0 36px;flex-wrap:wrap}
+.price-tag{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;padding:5px 14px;border:1px solid rgba(232,176,75,.3);border-radius:20px;color:#E8B04B}
+.oferta-items{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:40px 0;text-align:left}
+@media(max-width:480px){.oferta-items{grid-template-columns:1fr}}
+.oferta-item{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;background:#1E2229;border-radius:4px}
+.oferta-item svg{min-width:16px;margin-top:2px}
+.oferta-item p{font-size:13px;color:rgba(245,241,232,.7);margin:0}
+
+/* GARANTIA */
+.garantia-wrap{background:#1A1D22;padding:96px 24px}
+.garantia-inner{max-width:760px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:32px}
+.selo{width:140px;height:140px;position:relative;flex-shrink:0}
+.selo svg{width:140px;height:140px}
+.garantia-text h2{font-family:'Playfair Display',serif;font-size:28px;font-weight:800;color:#F5F1E8;margin-bottom:14px}
+.garantia-text p{font-size:16px;color:rgba(245,241,232,.6);max-width:560px;line-height:1.8}
+
+/* URGÊNCIA */
+.urgencia-wrap{background:#0E0F11;border-top:1px solid rgba(245,241,232,.06);border-bottom:1px solid rgba(245,241,232,.06);padding:56px 24px}
+.urgencia-inner{max-width:680px;margin:0 auto;display:flex;gap:20px;align-items:flex-start}
+.urg-icon{flex-shrink:0;margin-top:3px}
+.urgencia-inner p{font-size:15px;color:rgba(245,241,232,.55);line-height:1.8}
+
+/* CTA FINAL */
+.cta-final{background:#14171C;padding:96px 24px;text-align:center}
+.cta-final h2{font-family:'Playfair Display',serif;font-size:clamp(24px,4vw,38px);font-weight:800;color:#F5F1E8;margin-bottom:12px}
+.cta-final p{font-size:16px;color:rgba(245,241,232,.45);margin-bottom:40px}
+.btn-red{display:inline-block;background:#C0392B;color:#fff;font-size:15px;font-weight:700;padding:20px 48px;border-radius:4px;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;border:none;transition:background .15s,transform .15s}
+.btn-red:hover{background:#d44435;transform:translateY(-1px)}
+.cta-micro{font-size:12px;color:rgba(245,241,232,.25);margin-top:16px;letter-spacing:.5px}
+
+/* PS */
+.ps-wrap{background:#1A1D22;padding:64px 24px;border-top:1px solid rgba(232,176,75,.08)}
+.ps-inner{max-width:680px;margin:0 auto}
+.ps-inner p{font-size:15px;color:rgba(245,241,232,.55);line-height:1.9}
+.ps-inner strong{color:#E8B04B;font-weight:600}
+
+footer{background:#0E0F11;padding:28px 24px;text-align:center;color:rgba(245,241,232,.18);font-size:12px;letter-spacing:.5px}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero-wrap">
+  <span class="note-deco" style="top:20px;right:8%">♪</span>
+  <span class="note-deco" style="top:180px;left:3%;font-size:50px">♫</span>
+  <div class="hero-inner">
+    <div class="badge">Para professores de canto</div>
+    <h1 class="hero-h1">Por que você ainda cobra <span class="gold">R$50</span> a hora dando o mesmo conteúdo que professor de R$150 cobra?</h1>
+    <p class="hero-sub">A diferença não é talento. É estrutura. E ela cabe num PDF.</p>
+    <div class="hero-cta-row">
+      <a href="#oferta" class="btn-gold">Quero cobrar mais e parar de improvisar</a>
+      <span class="hero-cta-note">Acesso imediato após o pagamento</span>
+    </div>
+    <div class="hero-mockup">
+      <div class="pdf-mockup">
+        <div class="pdf-corner"></div>
+        <div class="pdf-header">
+          <div class="pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v5M10 3l-3 3M10 3l3 3" stroke="#E8B04B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="8" width="14" height="9" rx="2" stroke="#E8B04B" stroke-width="1.5"/></svg>
+          </div>
+          <div>
+            <div class="pdf-title">Pack de Canto<br>600 Aulas Estruturadas</div>
+            <div class="pdf-sub">Técnica Vocal · Do Zero ao Avançado</div>
+          </div>
+        </div>
+        <div class="pdf-lines">
+          <div class="pdf-line"></div>
+          <div class="pdf-line short"></div>
+          <div class="pdf-line"></div>
+          <div class="pdf-line gold"></div>
+          <div class="pdf-line short"></div>
+          <div class="pdf-line"></div>
+          <div class="pdf-line short"></div>
+        </div>
+        <div class="pdf-badge">600 aulas</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BAND -->
+<div class="band">
+  <p>Com <strong>600 aulas de canto já estruturadas</strong> e prontas pra aplicar, você para de improvisar, passa a ensinar como especialista e cobra o preço que sempre mereceu cobrar. Sem o aluno questionar.</p>
+</div>
+
+<!-- LEAD -->
+<div class="lead-section">
+  <section>
+    <p>Você ama dar aula. Seus alunos evoluem, gostam de você, te indicam. Mas no fim do mês a conta não fecha.</p>
+    <p>E no fundo você sabe por quê. Cada aula você monta na hora. Pensa o que vai passar enquanto o aluno aquece. Improvisa o exercício, lembra de um vídeo do YouTube, segue o feeling. Funciona.</p>
+    <p class="highlight">Mas quando algo parece amador, ninguém paga caro por aquilo.</p>
+    <p>O que separa o professor que cobra R$50 do que cobra R$150 quase nunca é a voz ou a técnica. É a sensação de método. É o aluno olhar e pensar: "essa pessoa sabe exatamente onde vou chegar." Essa percepção tem preço. E hoje você está deixando ela na mesa toda semana.</p>
+  </section>
+</div>
+
+<!-- WAVE -->
+<div class="wave-divider">
+  <svg viewBox="0 0 900 40" xmlns="http://www.w3.org/2000/svg"><polyline points="0,20 30,10 60,30 90,8 120,28 150,12 180,24 210,6 240,26 270,14 300,22 330,8 360,28 390,12 420,20 450,6 480,26 510,14 540,22 570,8 600,28 630,12 660,24 690,8 720,28 750,14 780,22 810,10 840,26 870,12 900,20" fill="none" stroke="#E8B04B" stroke-width="1.5"/></svg>
+</div>
+
+<!-- COMPARATIVO -->
+<div class="compare-wrap">
+  <div class="compare-inner">
+    <h2 class="compare-title">A diferença não está na voz. Está no sistema.</h2>
+    <div class="compare-grid">
+      <div class="compare-card bad">
+        <h3>Sem método</h3>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="rgba(245,241,232,0.2)" stroke-width="1.2"/><path d="M5 5l6 6M11 5l-6 6" stroke="rgba(245,241,232,0.25)" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+          <p>Monta a aula enquanto o aluno aquece</p>
+        </div>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="rgba(245,241,232,0.2)" stroke-width="1.2"/><path d="M5 5l6 6M11 5l-6 6" stroke="rgba(245,241,232,0.25)" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+          <p>Aluno não sabe para onde está indo</p>
+        </div>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="rgba(245,241,232,0.2)" stroke-width="1.2"/><path d="M5 5l6 6M11 5l-6 6" stroke="rgba(245,241,232,0.25)" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+          <p>Cobra R$50 com medo de reajustar</p>
+        </div>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="rgba(245,241,232,0.2)" stroke-width="1.2"/><path d="M5 5l6 6M11 5l-6 6" stroke="rgba(245,241,232,0.25)" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+          <p>Parece professor de bico, não especialista</p>
+        </div>
+      </div>
+      <div class="compare-card good">
+        <h3>Com o Pack</h3>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#8BC47A" stroke-width="1.2"/><path d="M4.5 8l2.5 2.5 4.5-5" stroke="#8BC47A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p>Abre o PDF e aplica em 30 segundos</p>
+        </div>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#8BC47A" stroke-width="1.2"/><path d="M4.5 8l2.5 2.5 4.5-5" stroke="#8BC47A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p>Progressão clara que comprova evolução</p>
+        </div>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#8BC47A" stroke-width="1.2"/><path d="M4.5 8l2.5 2.5 4.5-5" stroke="#8BC47A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p>Reajusta com segurança, sem perder aluno</p>
+        </div>
+        <div class="compare-item">
+          <div class="compare-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#8BC47A" stroke-width="1.2"/><path d="M4.5 8l2.5 2.5 4.5-5" stroke="#8BC47A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p>Posicionado como referência com lista de espera</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DOR CARD -->
+<div class="dor-wrap">
+  <div class="dor-inner">
+    <div class="dor-card">
+      <div class="dor-eyebrow">O que você deixa na mesa todo ano</div>
+      <div class="dor-num">R$29.000</div>
+      <div class="dor-label">São 20 alunos, R$30 a menos por aula, toda semana. Mais de R$2.400 por mês que você trabalha e não recebe.</div>
+      <div class="dor-note">Improvisar não é falta de competência. É falta de sistema.</div>
+    </div>
+  </div>
+</div>
+
+<!-- SOLUÇÃO -->
+<div class="solucao-section">
+  <section>
+    <h2>Apresento o Pack de Canto com <span>600 Aulas Estruturadas</span></h2>
+    <p>São 600 aulas de técnica vocal prontas, organizadas do zero ao avançado, em PDF, pra você aplicar direto. Cada uma tem objetivo claro, passo a passo, exercício prático e progressão.</p>
+    <p>Isso muda a percepção na <strong>primeira aula</strong>. Quando o aluno percebe que existe um método por trás, que cada encontro tem propósito e sequência, ele para de te enxergar como "alguém que dá aula" e passa a te enxergar como <strong>referência</strong>.</p>
+    <p>Referência não negocia preço. Referência tem lista de espera.</p>
+    <p>O Pack não te ensina a cantar melhor. Ele te dá o que faltava pra você <strong>cobrar como o profissional que você já é</strong>.</p>
+  </section>
+</div>
+
+<!-- WAVE -->
+<div class="wave-divider" style="background:#F5F1E8">
+  <svg viewBox="0 0 900 40" xmlns="http://www.w3.org/2000/svg" style="background:#1A1D22"><polyline points="0,20 30,10 60,30 90,8 120,28 150,12 180,24 210,6 240,26 270,14 300,22 330,8 360,28 390,12 420,20 450,6 480,26 510,14 540,22 570,8 600,28 630,12 660,24 690,8 720,28 750,14 780,22 810,10 840,26 870,12 900,20" fill="none" stroke="rgba(20,23,28,0.12)" stroke-width="1.5"/></svg>
+</div>
+
+<!-- BENEFÍCIOS -->
+<div class="benefits-wrap">
+  <div class="benefits-inner">
+    <h2>O que está incluído</h2>
+    <div class="benefit-item">
+      <div class="b-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M4 6h12M4 14h7" stroke="#E8B04B" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div>
+      <div class="benefit-text">
+        <h4>600 aulas prontas, do zero ao avançado</h4>
+        <p>Estruturadas em PDF, sem você precisar montar nada. Abre, aplica e o aluno evolui.</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="b-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="#E8B04B" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div>
+      <div class="benefit-text">
+        <h4>Progressão que comprova evolução</h4>
+        <p>O argumento mais forte pra justificar reajuste sem o aluno questionar.</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="b-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="#E8B04B" stroke-width="1.5"/><path d="M7 10l2 2 4-4" stroke="#E8B04B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="benefit-text">
+        <h4>A estrutura que posiciona você como referência</h4>
+        <p>Quando o aluno percebe método, para de te enxergar como professor de bico.</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="b-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4c0 0-5 2.5-5 6.5C5 14 7 16 10 16s5-2 5-5.5C15 6.5 10 4 10 4z" stroke="#E8B04B" stroke-width="1.5"/></svg>
+      </div>
+      <div class="benefit-text">
+        <h4>Roteiros com tempo estimado e tarefa de casa</h4>
+        <p>Aplicações reais com repertório e interpretação.</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="b-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 16l4-4m0 0l8-8M8 12l2-2" stroke="#E8B04B" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div>
+      <div class="benefit-text">
+        <h4>Tempo livre pra crescer sua agenda</h4>
+        <p>Pare de gastar a noite montando aula. Use esse tempo para pegar mais alunos pagantes.</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="b-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v7l4 2" stroke="#E8B04B" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="11" r="7" stroke="#E8B04B" stroke-width="1.5"/></svg>
+      </div>
+      <div class="benefit-text">
+        <h4>Material que se paga no primeiro reajuste</h4>
+        <p>R$27,90 contra o que você deixa na mesa todo mês. A conta não precisa de reflexão.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BÔNUS -->
+<div class="bonus-wrap">
+  <div class="bonus-inner">
+    <h2>Kit de profissionalização</h2>
+    <p class="bonus-sub">Incluso sem custo adicional para posicionar você como profissional completo</p>
+    <div class="bonus-grid">
+      <div class="bonus-card">
+        <div class="bonus-card-top"><img src="https://metodoautocoaching.com/wp-content/uploads/2026/05/Q5BiM-removebg-preview.png" alt="Modelos de contrato"/></div>
+        <div class="bonus-card-body"><div class="bonus-tag">Bônus 01</div><p>Modelos de contrato prontos para atender como profissional</p></div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-top"><img src="https://metodoautocoaching.com/wp-content/uploads/2026/05/QEqOw-removebg-preview.png" alt="Planner digital"/></div>
+        <div class="bonus-card-body"><div class="bonus-tag">Bônus 02</div><p>Planner digital para professores de música</p></div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-top"><img src="https://metodoautocoaching.com/wp-content/uploads/2026/05/w9pVa-removebg-preview.png" alt="Oratória Magnética"/></div>
+        <div class="bonus-card-body"><div class="bonus-tag">Bônus 03</div><p>Oratória Magnética para Professores de Música</p></div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-top"><img src="https://metodoautocoaching.com/wp-content/uploads/2026/05/m1vce-removebg-preview.png" alt="Método Sala Lotada Musical"/></div>
+        <div class="bonus-card-body"><div class="bonus-tag">Bônus 04</div><p>Método Sala Lotada Musical</p></div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-top"><img src="https://metodoautocoaching.com/wp-content/uploads/2026/05/cILwM-removebg-preview.png" alt="Formação IA Musical"/></div>
+        <div class="bonus-card-body"><div class="bonus-tag">Bônus 05</div><p>Formação IA Musical do básico ao avançado</p></div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-top"><img src="https://metodoautocoaching.com/wp-content/uploads/2026/05/2cZmt-removebg-preview.png" alt="Guia Partitura"/></div>
+        <div class="bonus-card-body"><div class="bonus-tag">Bônus 06</div><p>Guia Rápido para Ler Partitura em 7 Passos</p></div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-top"><img src="https://metodoautocoaching.com/wp-content/uploads/2026/05/GEqEe-removebg-preview.png" alt="Percepção Rítmica"/></div>
+        <div class="bonus-card-body"><div class="bonus-tag">Bônus 07</div><p>Guia Prático de Percepção Rítmica</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROVA SOCIAL -->
+<div class="prova-wrap">
+  <div class="prova-inner">
+    <h2>O que dizem os professores</h2>
+    <div class="t-placeholder">
+      <p>Wallace, insira aqui 2 ou 3 depoimentos reais.<br>O depoimento ideal mostra resultado financeiro.<br><br>Modelo para pedir: "Eu cobrava R$60 a hora e tinha medo de subir. Estruturei as aulas, reajustei para R$120 e nenhum aluno saiu. Hoje tenho lista de espera." Nome, cidade.</p>
+    </div>
+  </div>
+</div>
+
+<!-- OFERTA -->
+<div class="oferta-wrap" id="oferta">
+  <span class="note-deco" style="bottom:40px;right:5%;font-size:100px">♩</span>
+  <div class="oferta-inner">
+    <h2>Pack de Canto, 600 Aulas Estruturadas</h2>
+    <div class="price-card">
+      <div class="price-de">De R$197,00</div>
+      <div class="price-por"><sub>R$</sub>27<sup>,90</sup></div>
+      <div class="price-tags">
+        <span class="price-tag">Pagamento único</span>
+        <span class="price-tag">Acesso vitalício</span>
+        <span class="price-tag">Acesso imediato</span>
+      </div>
+      <a href="#" class="btn-gold" style="display:inline-block;width:100%;text-align:center">Quero cobrar mais agora</a>
+    </div>
+    <div class="oferta-items" style="max-width:520px;margin:32px auto 0">
+      <div class="oferta-item">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#E8B04B" stroke-width="1"/><path d="M5 8l2 2 4-4" stroke="#E8B04B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>600 aulas em PDF, do zero ao avançado</p>
+      </div>
+      <div class="oferta-item">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#E8B04B" stroke-width="1"/><path d="M5 8l2 2 4-4" stroke="#E8B04B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>Roteiros com passo a passo e tarefa de casa</p>
+      </div>
+      <div class="oferta-item">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#E8B04B" stroke-width="1"/><path d="M5 8l2 2 4-4" stroke="#E8B04B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>Aplicações com repertório e interpretação</p>
+      </div>
+      <div class="oferta-item">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#E8B04B" stroke-width="1"/><path d="M5 8l2 2 4-4" stroke="#E8B04B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>Atualizações futuras incluídas</p>
+      </div>
+      <div class="oferta-item" style="grid-column:1/-1">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#E8B04B" stroke-width="1"/><path d="M5 8l2 2 4-4" stroke="#E8B04B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>Todos os 7 bônus do kit de profissionalização</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GARANTIA -->
+<div class="garantia-wrap">
+  <div class="garantia-inner">
+    <div class="selo">
+      <svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="70" cy="70" r="62" stroke="#E8B04B" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <circle cx="70" cy="70" r="54" stroke="#E8B04B" stroke-width="1" opacity=".4"/>
+        <circle cx="70" cy="70" r="46" fill="#1C1800" stroke="#E8B04B" stroke-width="1.2"/>
+        <text x="70" y="62" text-anchor="middle" font-family="'Playfair Display',serif" font-size="30" font-weight="900" fill="#E8B04B">30</text>
+        <text x="70" y="76" text-anchor="middle" font-family="'Inter',sans-serif" font-size="9" letter-spacing="2" fill="#E8B04B" font-weight="600">DIAS</text>
+        <text x="70" y="90" text-anchor="middle" font-family="'Inter',sans-serif" font-size="7.5" letter-spacing="1.5" fill="rgba(232,176,75,0.6)">GARANTIA</text>
+      </svg>
+    </div>
+    <div class="garantia-text">
+      <h2>Risco zero por 30 dias</h2>
+      <p>Acesse tudo, aplique nas suas aulas e veja a mudança na reação dos alunos. Se em 30 dias você achar que não vale, peça o reembolso e devolvemos cada centavo. Sem pergunta, sem burocracia. O risco é todo nosso.</p>
+    </div>
+  </div>
+</div>
+
+<!-- CTA FINAL -->
+<div class="cta-final">
+  <h2>Cada semana cobrando barato é dinheiro que não volta.</h2>
+  <p>Quanto antes você estrutura, antes você reajusta.</p>
+  <a href="#oferta" class="btn-red">Quero cobrar mais e parar de improvisar</a>
+  <p class="cta-micro">R$27,90 · pagamento único · acesso vitalício · 30 dias de garantia</p>
+</div>
+
+<!-- URGÊNCIA -->
+<div class="urgencia-wrap">
+  <div class="urgencia-inner">
+    <div class="urg-icon">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="#C0392B" stroke-width="1.2"/><path d="M9 5v5M9 13v.5" stroke="#C0392B" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </div>
+    <p>Esse valor de lançamento pode encerrar a qualquer momento. A conta de R$27,90 contra o que você deixa na mesa todo mês não precisa de muita reflexão.</p>
+  </div>
+</div>
+
+<!-- PS -->
+<div class="ps-wrap">
+  <div class="ps-inner">
+    <p><strong>P.S.</strong> A verdade que ninguém te conta: seus alunos não pagam pela sua hora, pagam pela sensação de que você sabe exatamente onde vão chegar. Essa sensação se chama método. Por <strong>R$27,90</strong> você passa a ter um, e passa a cobrar como quem tem. O material custa menos que uma única aula sua. Depois do primeiro reajuste, ele se paga pra sempre.</p>
+  </div>
+</div>
+
+<footer>© 2025 · Todos os direitos reservados</footer>
+
+</body>
+</html>
